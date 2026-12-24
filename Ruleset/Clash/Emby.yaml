@@ -51,6 +51,10 @@ payload:
   # --> 乐蛙 Emby
   - DOMAIN-SUFFIX, taotu.ink
   - DOMAIN-SUFFIX, atrct.cn
+# --> EmbyHub
+  - DOMAIN-SUFFIX, ednovas.org
+# --> 大厨菜单服
+  - DOMAIN-SUFFIX, thxnk.cc
 
 
 # -->> 转公费

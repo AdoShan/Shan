@@ -70,7 +70,7 @@ payload:
 # -->> 梓喵
   - DOMAIN, tracker.azusa.wiki
 # -->> 瓷器
-  - DOMAIN, tracker.hdchina.org
+  - DOMAIN, tracker.hdwing.org
 # -->> FileList
   - DOMAIN, reactor.filelist.io
   - DOMAIN, reactor.flro.org

@@ -77,7 +77,7 @@ payload:
 # -> TCCF
   - DOMAIN-SUFFIX, et8.org
 # -> 瓷器
-  - DOMAIN-SUFFIX, hdchina.org
+  - DOMAIN-SUFFIX, hdwing.org
 # -> FileList
   - DOMAIN-SUFFIX, filelist.io
 
