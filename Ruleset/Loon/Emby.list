@@ -1,12 +1,7 @@
 # —>> 终点站
 DOMAIN-SUFFIX, emby.wtf
-# —>> 卡戎
-DOMAIN-SUFFIX, charontv.com
-# —>> 卷毛鼠
-DOMAIN-SUFFIX, jmsooo.com
-DOMAIN-SUFFIX, cr18.eu.org
 # --> CC
-DOMAIN-SUFFIX, cc.coemn.com
+DOMAIN-SUFFIX, ccemby.eu.org
 # --> Peach
 DOMAIN-SUFFIX, peachmv.me
 # --> SYN Streaming
@@ -14,12 +9,8 @@ DOMAIN, stream.ntrrr.top
 DOMAIN-SUFFIX, ntrrr.top
 # -->> EmbyPlus 纸片人
 DOMAIN-SUFFIX, embyplus.org
-# -->> 牢大科蜜直升机餐厅
-DOMAIN-SUFFIX, mius.uk
-# -->> 天南小筑
-DOMAIN-SUFFIX, nanflix.net
-# -->> Levilde Luminia
-DOMAIN-SUFFIX, eggtartemby.itsmyduty.top
+# --> Future Echo音乐服
+DOMAIN, music.mefun.org
 # -->> 星云Emby
 DOMAIN, emby.nebula-media.org
 DOMAIN-SUFFIX, nebula-media.org
@@ -29,31 +20,18 @@ DOMAIN-SUFFIX, chilledmelon.com
 DOMAIN-SUFFIX, lyrebirdemby.com
 # -->> 惊蛰
 DOMAIN, emby.jingzhe.pro
-# -->> iKun音乐服
-DOMAIN, music.xxxh.de
-# -->> MeFun
-DOMAIN-SUFFIX, mefun.org
-# --> Future Echo音乐服
-DOMAIN, music.mefun.org
-# -->> PaoluEmby
-DOMAIN, cctv.paoluma.de
-# --> ZoxFree
-DOMAIN, zoxfree.3767483.xyz
-# --> PlayZ
-DOMAIN, playz.mjji.de
 # --> HG
 DOMAIN-SUFFIX, 111660.xyz
 # --> JMS
 DOMAIN-SUFFIX, cr18.eu.org
 # --> Unbound Emby
 DOMAIN-SUFFIX, faemby.vip
-# --> 乐蛙 Emby
-DOMAIN-SUFFIX, taotu.ink
-DOMAIN-SUFFIX, atrct.cn
 # --> EmbyHub
 DOMAIN-SUFFIX, ednovas.org
 # --> 大厨菜单服
 DOMAIN-SUFFIX, thxnk.cc
+# --> NON Mini
+DOMAIN-SUFFIX, nonx.eu.cc
 
 
 # -->> 转公费
@@ -69,6 +47,13 @@ DOMAIN-SUFFIX, gugu.media
 DOMAIN-SUFFIX, flare.catlinks.co.uk
 # --> Temby
 DOMAIN-SUFFIX, 285286.xyz
+# -->> 天南小筑
+DOMAIN-SUFFIX, nanflix.net
+# -->> MeFun
+DOMAIN-SUFFIX, mefun.org
+# --> 乐蛙
+DOMAIN-SUFFIX, taotu.ink
+DOMAIN-SUFFIX, atrct.cn
 
 # -->> 已关闭
 # --> 品云
@@ -93,6 +78,20 @@ DOMAIN-SUFFIX, bsem.ddns.me
 DOMAIN-SUFFIX, ju.dog
 # --> 熊猫
 DOMAIN-SUFFIX, emby.kim
+# --> 卡戎
+DOMAIN-SUFFIX, charontv.com
+# --> 牢大科蜜直升机餐厅
+DOMAIN-SUFFIX, mius.uk
+# --> Levilde Luminia
+DOMAIN-SUFFIX, eggtartemby.itsmyduty.top
+# --> iKun音乐服
+DOMAIN, music.xxxh.de
+# --> PaoluEmby
+DOMAIN, cctv.paoluma.de
+# --> ZoxFree
+DOMAIN, zoxfree.3767483.xyz
+# --> PlayZ
+DOMAIN, playz.mjji.de
 # --> PornEmby
 DOMAIN-SUFFIX, pornemby.club
 # --> TreeDiagram

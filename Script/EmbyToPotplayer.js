@@ -8,7 +8,6 @@
 // @include       *:8*
 // @include       *emby.wtf*
 // @include       *.charontv.com*
-// @include       *jmsooo.com*
 // @include       *misakaf.org*
 // @include       *misty.ltd*
 // @include       *bsem.ddns.me*
