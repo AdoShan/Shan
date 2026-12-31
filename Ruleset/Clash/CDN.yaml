@@ -10,6 +10,15 @@ payload:
   - DOMAIN-SUFFIX, githubassets.com
   - DOMAIN, codeload.github.com
 
+# -->> VS Code (web)
+# vscode.dev 是 GitHub 网页版 VS Code，页面与 CDN / 资源域名统一放这里，
+# 避免被上游 Microsoft 规则集拆到另一个出口
+  - DOMAIN, vscode.dev
+  - DOMAIN, github.dev
+  - DOMAIN-SUFFIX, vscode-cdn.net
+  - DOMAIN-SUFFIX, vscode-unpkg.net
+  - DOMAIN-SUFFIX, vscode-webview.net
+
 # -->> BiliBili视频播放
   - DOMAIN, upos-hz-mirrorakam.akamaized.net
 
