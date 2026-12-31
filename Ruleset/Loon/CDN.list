@@ -2,11 +2,12 @@
 DOMAIN-KEYWORD, cdn
 
 # -->> GitHub加速
-#DOMAIN, cdn.jsdelivr.net
+DOMAIN, cdn.jsdelivr.net
 
 # -->> GitHub
 DOMAIN-SUFFIX, githubusercontent.com
-DOMAIN-KEYWORD, github
+DOMAIN-SUFFIX, githubassets.com
+DOMAIN, codeload.github.com
 
 # -->> BiliBili视频播放
 DOMAIN, upos-hz-mirrorakam.akamaized.net
