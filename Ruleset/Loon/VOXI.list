@@ -1,0 +1,36 @@
+# -->> VOXI / Vodafone UK
+# VOXI 是 Vodafone UK 旗下品牌，走 Vodafone UK 网络
+# 来源：
+#   https://github.com/jasonniceo/loon/blob/master/voxi.list
+#   https://github.com/Invincible-Tyrannosaurus/clash-rule/blob/main/UK_Res.list
+#   https://github.com/LurnD/Wi-Fi-Calling-Rules/blob/main/rules/voxi-vodafone-uk.list
+#   https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Loon/Vodafone/Vodafone.list
+DOMAIN-SUFFIX, voxi.co.uk
+DOMAIN-SUFFIX, vodafone.co.uk
+
+# -->> VOXI 页面与后台依赖
+DOMAIN, voxi-prod1.waf.digital-prod.vodafoneaws.co.uk
+DOMAIN, images.vodafone.co.uk
+DOMAIN, entsrv-uk.vodafone.com
+DOMAIN, gcpsmapi.vodafone.com
+
+# -->> eSIM 写卡与 Wi-Fi Calling（VOXI / Vodafone UK）
+DOMAIN, vfgb.idemia.io
+DOMAIN, vuk-gto.prod.ondemandconnectivity.com
+DOMAIN-SUFFIX, mnc015.mcc234.pub.3gppnetwork.org
+IP-CIDR, 88.82.0.0/19, no-resolve
+IP-CIDR, 148.252.160.0/19, no-resolve
+IP-CIDR, 46.68.0.0/17, no-resolve
+IP-CIDR, 87.194.0.0/16, no-resolve
+IP-CIDR, 31.94.0.0/16, no-resolve
+
+# -->> 在线客服（Nuance / Genesys）
+DOMAIN, vodafoneuk.digital.nuance.com
+DOMAIN, media-uk1.digital.nuance.com
+DOMAIN, deployments.stratuscx.com
+DOMAIN, www.messenger.stratuscx.com
+DOMAIN, apps.euw2.pure.cloud
+DOMAIN, api-cdn.euw2.pure.cloud
+
+# -->> 付款页风控
+DOMAIN, dcv7.service.vesta.io
