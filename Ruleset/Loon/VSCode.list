@@ -1,8 +1,0 @@
-# -->> VS Code (web)
-# vscode.dev / github.dev 页面与资源分散在多个域名，统一走 Global 组（默认美国代理）
-# 必须放在 CDN 规则集之前引用，否则 vscode-cdn.net 会被 CDN 的 DOMAIN-KEYWORD, cdn 提前截走
-DOMAIN-SUFFIX, vscode.dev
-DOMAIN-SUFFIX, github.dev
-DOMAIN-SUFFIX, vscode-cdn.net
-DOMAIN-SUFFIX, vscode-unpkg.net
-DOMAIN-SUFFIX, vscode-webview.net
